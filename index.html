@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Libros y Lectura</title>
+ 
+  <!-- Tipografía clásica -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+ 
+  <style>
+    :root {
+      --tobacco: #B59E7D;
+      --vanilla: #F1EADA;
+      --mountain: #AAA396;
+      --sand: #CEC1A8;
+      --mahogany: #584738;
+    }
+ 
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+ 
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: var(--sand);
+      color: var(--mahogany);
+      line-height: 1.7;
+    }
+ 
+    .page {
+      max-width: 1100px;
+      margin: 60px auto;
+      background-color: var(--vanilla);
+      border: 1px solid var(--mountain);
+    }
+ 
+    header {
+      padding: 60px 80px 40px;
+      text-align: center;
+    }
+ 
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 15px;
+    }
+ 
+    header p {
+      font-size: 1.1rem;
+    }
+ 
+    /* IMAGEN PRINCIPAL */
+    .hero-image {
+      height: 360px;
+      margin: 40px 80px;
+      background-image: url("https://i.pinimg.com/736x/60/a8/bd/60a8bd682c0b8d78ba61e1d230aff6f7.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+ 
+    section {
+      padding: 40px 80px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+ 
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+ 
+    section p {
+      font-size: 1rem;
+      text-align: justify;
+    }
+ 
+    /* IMÁGENES SECUNDARIAS */
+    .image-box {
+      height: 260px;
+      background-size: cover;
+      background-position: center;
+    }
+ 
+    .img-1 {
+      background-image: url("https://i.pinimg.com/736x/56/00/c9/5600c92bc8c9d6691b24066569e1ec60.jpg");
+    }
+ 
+    .img-2 {
+      background-image: url("https://i.pinimg.com/736x/0e/7a/e2/0e7ae2068aa3bff0a598efcd6e26189f.jpg");
+    }
+ 
+    .importance {
+      background-color: var(--sand);
+    }
+ 
+    footer {
+      padding: 70px 60px;
+      background-color: var(--mahogany);
+      color: var(--vanilla);
+    }
+ 
+    footer h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 50px;
+    }
+ 
+    .sections {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+    }
+ 
+    .section-box {
+      background-color: var(--vanilla);
+      color: var(--mahogany);
+      padding: 25px;
+      text-align: center;
+      border: 1px solid var(--tobacco);
+    }
+ 
+    .section-box h3 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+ 
+    .section-box p {
+      font-size: 0.9rem;
+    }
+ 
+    @media (max-width: 900px) {
+      section {
+        grid-template-columns: 1fr;
+      }
+ 
+      .sections {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+ 
+    @media (max-width: 500px) {
+      header,
+      section {
+        padding: 40px;
+      }
+ 
+      .hero-image {
+        margin: 30px 40px;
+      }
+ 
+      .sections {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+ 
+<body>
+ 
+  <div class="page">
+ 
+    <header>
+      <h1>Libros y lectura</h1>
+      <p>Una ventana al conocimiento, la imaginación y el pensamiento crítico</p>
+    </header>
+ 
+    <div class="hero-image"></div>
+ 
+    <section>
+      <div>
+        <h2>La lectura como puente al saber</h2>
+        <p>
+          La lectura permite acceder a conocimientos, ideas y experiencias acumuladas
+          a lo largo de la historia. A través de los libros, las personas desarrollan
+          habilidades cognitivas, amplían su comprensión del mundo y fortalecen su
+          formación intelectual.
+        </p>
+      </div>
+      <div class="image-box img-1"></div>
+    </section>
+ 
+    <section class="importance">
+      <div class="image-box img-2"></div>
+      <div>
+        <h2>La importancia de leer</h2>
+        <p>
+          Leer mejora la concentración, el vocabulario y el pensamiento crítico.
+          Además, fomenta la empatía y la imaginación, ayudando a las personas a
+          comprender diferentes realidades y a formar criterios propios.
+        </p>
+      </div>
+    </section>
+ 
+    <footer>
+      <h2>Apartados principales</h2>
+ 
+      <div class="sections">
+        <div class="section-box">
+          <h3>Conocimiento</h3>
+          <p>Los libros transmiten saberes esenciales.</p>
+        </div>
+
+        <div class="section-box">
+          <h3>Imaginación</h3>
+          <p>Estimulan la creatividad y la fantasía.</p>
+        </div>
+ 
+        <div class="section-box">
+          <h3>Pensamiento crítico</h3>
+          <p>Ayudan a analizar y reflexionar.</p>
+        </div>
+ 
+        <div class="section-box">
+          <h3>Cultura</h3>
+          <p>Preservan la historia y la identidad.</p>
+        </div>
+ 
+        <div class="section-box">
+          <h3>Vida diaria</h3>
+          <p>Mejoran el aprendizaje y la comunicación.</p>
+        </div>
+      </div>
+    </footer>
+ 
+  </div>
+ 
+</body>
+</html>
+ 
